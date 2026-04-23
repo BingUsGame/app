@@ -1,0 +1,12 @@
+[submodule "infra"]
+	path = infra
+	url = git@github.com:BingUsGame/infra.git
+	branch = main
+[submodule "web"]
+	path = web
+	url = git@github.com:BingUsGame/web.git
+	branch = main
+[submodule ".claude"]
+	path = .claude
+	url = git@github.com:BingUsGame/.claude.git
+	branch = main
